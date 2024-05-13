@@ -1,1 +1,4 @@
-Welcome to the AETT wiki!
+Welcome to download and use this app. Hope you can share with your friends, we will continue to optimize the application and improve the user experience. If you encounter any problems during use, please provide us with suggestions and feedback.
+This is an application about the observation ability of animals with diverse postures and shapes. In the start interface, you can choose different levels to start with. Different levels correspond to different numbers of images. After starting, you will see a cute animal pattern, which you have never seen before. You need to find the same image from multiple patterns above within the specified time. Remember, you can only click once within the specified time to see how many points you can get!
+# ### **Email:[iwourwerbell0het@hotmail.com](mailto:iwourwerbell0het@hotmail.com)**
+![Simulator Screenshot - iPhone 8 Plus - 2024-05-13 at 12 10 15](https://github.com/weqrewqre/AETT/assets/157354431/b5f92592-8bb5-44d5-8176-63164befb03f)
